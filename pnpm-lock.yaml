@@ -250,8 +250,8 @@ importers:
         specifier: 4.3.5
         version: 4.3.5
       turbo:
-        specifier: 2.11.16
-        version: 2.11.16
+        specifier: 2.11.17
+        version: 2.11.17
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -486,33 +486,33 @@ packages:
   '@total-typescript/ts-reset@0.6.1':
     resolution: {integrity: sha512-cka47fVSo6lfQDIATYqb/vO1nvFfbPw7uWLayIXIhGETj0wcOOlrlkobOMDNQOFr9QOafegUPq13V2+6vtD7yg==}
 
-  '@turbo/darwin-64@2.11.16':
-    resolution: {integrity: sha512-aAr51BpWcjhMxKGZVvwW7pndXpG1VpZChdxmsCkx1s76QfppWn5Fk+KNdnkZcgssYZ16VtY6+9JAh6YSrZEPLg==}
+  '@turbo/darwin-64@2.11.17':
+    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.16':
-    resolution: {integrity: sha512-tLBvoJGvPmO+nTzmJJo+UENn1n376IngVZYHekygs8cgeVr9cKlDeGAwY+Q8vUbs7LRamO/BETa/VwWe7BWO6Q==}
+  '@turbo/darwin-arm64@2.11.17':
+    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.16':
-    resolution: {integrity: sha512-i/zM+F63oz669vC7QkpINstE+L/7QiQEImMUBWV6QEcVvjeSr7ZEQmM0o0pW13JYglyc321nEHLRNHj0FGW4nQ==}
+  '@turbo/linux-64@2.11.17':
+    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.16':
-    resolution: {integrity: sha512-1dvIrhaHQXxqF4+b7kJ6F+3vul9VlzpveZVvZS/1SA5b6iDsSa1kbpgCdDw3KoYLK0x6MssxzevpEMIvnmsNlQ==}
+  '@turbo/linux-arm64@2.11.17':
+    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.16':
-    resolution: {integrity: sha512-6AA1QU64VK9lrs02s7KjR2NhzKZorpuFMKPFV/VkOY+O0aQ8jplQ0zT3TO2AlDAllZohn6cyu26xrPnT5Eid4A==}
+  '@turbo/windows-64@2.11.17':
+    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.16':
-    resolution: {integrity: sha512-YVaD0/pmFWUXy/CrgI35vASCRpyIAJmvyY7oZ/nXJYtYSFmfrZWErofckpnMaTgJMSAgV1oJr+Pv6/0izMKpeA==}
+  '@turbo/windows-arm64@2.11.17':
+    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
     cpu: [arm64]
     os: [win32]
 
@@ -1489,8 +1489,8 @@ packages:
   tunnel-agent@0.6.0:
     resolution: {integrity: sha512-McnNiV1l8RYeY8tBgEpuodCC1mLUdbSN+CYBL7kJsJNInOP8UjDDEwdk6Mw60vdLLrr5NHKZhMAOSrR2NZuQ+w==}
 
-  turbo@2.11.16:
-    resolution: {integrity: sha512-Ut0tuEUux6VniivDtLdxKN/qWNZGck/kVId1niAco5XXt4xJjeUMJ1OubOEf5ueBOGenTy4l/yBB1QBvZZpBsQ==}
+  turbo@2.11.17:
+    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
   tweetnacl@0.14.5:
@@ -1736,22 +1736,22 @@ snapshots:
 
   '@total-typescript/ts-reset@0.6.1': {}
 
-  '@turbo/darwin-64@2.11.16':
+  '@turbo/darwin-64@2.11.17':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.16':
+  '@turbo/darwin-arm64@2.11.17':
     optional: true
 
-  '@turbo/linux-64@2.11.16':
+  '@turbo/linux-64@2.11.17':
     optional: true
 
-  '@turbo/linux-arm64@2.11.16':
+  '@turbo/linux-arm64@2.11.17':
     optional: true
 
-  '@turbo/windows-64@2.11.16':
+  '@turbo/windows-64@2.11.17':
     optional: true
 
-  '@turbo/windows-arm64@2.11.16':
+  '@turbo/windows-arm64@2.11.17':
     optional: true
 
   '@types/node@26.6.12':
@@ -2535,14 +2535,14 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  turbo@2.11.16:
+  turbo@2.11.17:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.16
-      '@turbo/darwin-arm64': 2.11.16
-      '@turbo/linux-64': 2.11.16
-      '@turbo/linux-arm64': 2.11.16
-      '@turbo/windows-64': 2.11.16
-      '@turbo/windows-arm64': 2.11.16
+      '@turbo/darwin-64': 2.11.17
+      '@turbo/darwin-arm64': 2.11.17
+      '@turbo/linux-64': 2.11.17
+      '@turbo/linux-arm64': 2.11.17
+      '@turbo/windows-64': 2.11.17
+      '@turbo/windows-arm64': 2.11.17
 
   tweetnacl@0.14.5: {}
 
