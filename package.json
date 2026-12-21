@@ -35,7 +35,7 @@
     "sort-package-json": "4.2.0",
     "tailwindcss": "4.3.5",
     "turbo": "2.11.17",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.4",
     "vite-plugin-mkcert": "2.1.0",
     "vite-tsconfig-paths": "6.1.1"
