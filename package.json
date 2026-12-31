@@ -34,7 +34,7 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "sort-package-json": "4.2.1",
     "tailwindcss": "4.3.5",
-    "turbo": "2.11.18",
+    "turbo": "2.11.19",
     "typescript": "7.1.2",
     "vite": "8.4.6",
     "vite-plugin-mkcert": "2.1.0",
